@@ -1,0 +1,26 @@
+{
+  "name": "passable-controls-card",
+  "version": "1.0.0",
+  "description": "Material 3 Expressive general-purpose settings & controls hub card for Home Assistant with connected tabs, toggles, paired schedules, sliders, steppers, segmented selectors, transport bars, and summary/popup modes.",
+  "main": "passable-controls-card.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GBear09/passable-controls-card.git"
+  },
+  "keywords": [
+    "home-assistant",
+    "lovelace",
+    "custom-card",
+    "hacs",
+    "controls",
+    "settings",
+    "material-3",
+    "dashboard"
+  ],
+  "author": "GBear09",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/GBear09/passable-controls-card/issues"
+  },
+  "homepage": "https://github.com/GBear09/passable-controls-card#readme"
+}
